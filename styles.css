@@ -46,20 +46,23 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-ra
 /* Hero */
 .hero {
   position: relative;
-  height: min(640px, 82vh);
-  min-height: 420px;
+  /* Full viewport, like the previous site, so the stage lights and the
+     crowd both stay in frame. */
+  height: 100vh;
+  height: 100svh;
+  min-height: 480px;
   overflow: hidden;
   background: #08090b;
 }
 .hero__img {
   position: absolute; inset: 0;
   width: 100%; height: 100%;
-  object-fit: cover; object-position: 55% 45%;
+  object-fit: cover; object-position: 55% 50%;
 }
 .hero::after {
   content: "";
   position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgb(10 12 16 / 0) 40%, var(--bg) 100%);
+  background: linear-gradient(180deg, rgb(10 12 16 / 0) 60%, var(--bg) 100%);
 }
 .hero__text {
   position: absolute; left: 0; right: 0; bottom: 48px; z-index: 1;
