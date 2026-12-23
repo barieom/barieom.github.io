@@ -33,6 +33,21 @@
   if (!reduce.matches) start();
 })();
 
+// Email: stored reversed so scrapers reading the HTML don't find it.
+// The first click reveals it as a mailto link and copies it.
+(() => {
+  const btn = document.querySelector('.email');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    const addr = btn.dataset.e.split('').reverse().join('');
+    const a = document.createElement('a');
+    a.href = `mailto:${addr}`;
+    a.textContent = addr;
+    btn.replaceWith(a);
+    navigator.clipboard?.writeText(addr).catch(() => {});
+  }, { once: true });
+})();
+
 // Google Analytics 4. Set the measurement ID to turn it on.
 (() => {
   const GA_ID = ''; // e.g. 'G-XXXXXXXXXX'

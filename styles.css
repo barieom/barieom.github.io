@@ -94,7 +94,14 @@ main { padding-top: 64px; padding-bottom: 72px; }
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
   font-size: 14px; color: var(--muted);
 }
-.footer__links { display: flex; flex-wrap: wrap; gap: 20px; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; }
+
+.email {
+  font: inherit; color: var(--link); background: none; border: 0; padding: 0;
+  cursor: pointer;
+}
+.email:hover { text-decoration: underline; text-underline-offset: 3px; }
+.email:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
 
 @media (max-width: 600px) {
   .timeline__row { grid-template-columns: minmax(0, 1fr); gap: 2px; }
