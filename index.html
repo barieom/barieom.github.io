@@ -1,427 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-      <script async src="https://www.googletagmanager.com/gtag/js?id=UA-165314031-2"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'UA-165314031-2');
-      </script>
-
-  <!-- meta -->
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Barry Eom</title>
+  <meta name="description" content="Barry Eom is an AI product manager at Rillet, building Aura. Previously Agent Observability and Observability Pipelines at Datadog.">
+  <link rel="canonical" href="https://barryeom.com/">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="color-scheme" content="dark">
 
-  <title>Barry Eom | Byuri Eom</title>
-  <meta content="" name="keywords">
-  <meta content="" name="description">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://barryeom.com/">
+  <meta property="og:title" content="Barry Eom">
+  <meta property="og:description" content="AI product manager at Rillet, building Aura.">
+  <meta property="og:image" content="https://barryeom.com/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Barry giving the DASH 2023 keynote at Datadog">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Poppins:300,300i,400,400i,500,500i,600,600i,700,700i|Playfair+Display:400,400i,700,700i,900,900i" rel="stylesheet">
-
-  <!-- Bootstrap CSS File -->
-  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Libraries CSS Files -->
-  <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/magnific-popup/magnific-popup.css" rel="stylesheet">
-  <link href="lib/hover/hover.min.css" rel="stylesheet">
-
-  <!-- Main Stylesheet File -->
-  <link href="css/style.css" rel="stylesheet">
-
-  <!-- Responsive css -->
-  <link href="css/responsive.css" rel="stylesheet">
-
-  <!-- Favicon -->
-  <link rel="shortcut icon" href="assets/images/favicon.png">
-
-
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap">
+  <link rel="preload" as="image" href="/img/keynote-1600.jpg" imagesrcset="/img/keynote-960.jpg 960w, /img/keynote-1600.jpg 1600w, /img/keynote-2400.jpg 2400w" imagesizes="100vw">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
 </head>
-
 <body>
-
-  <!-- start section navbar -->
-  <nav id="main-nav">
-    <div class="row">
-      <div class="container">
-
-        <div class="logo">
-          <a href="index.html">
-            <p style="margin:0; padding-top:10px"> Barry Eom</p></a>
-        </div>
-
-        <div class="responsive"><i data-icon="m" class="ion-navicon-round"></i></div>
-
-        <!-- <ul class="nav-menu list-unstyled">
-          <li><a href="#header" class="smoothScroll">Home</a></li>
-          <li><a href="#about" class="smoothScroll">About</a></li>
-          <li><a href="#portfolio" class="smoothScroll">Portfolio</a></li>
-          <li><a href="#contact" class="smoothScroll">Contact</a></li>
-        </ul> -->
-
-      </div>
+  <header class="hero">
+    <img class="hero__img"
+         src="/img/keynote-1600.jpg"
+         srcset="/img/keynote-960.jpg 960w, /img/keynote-1600.jpg 1600w, /img/keynote-2400.jpg 2400w"
+         sizes="100vw"
+         width="2400" height="1388"
+         fetchpriority="high"
+         alt="Barry giving the DASH 2023 keynote at Datadog in front of a full audience">
+    <div class="hero__text pad">
+      <h1 class="hero__name">Barry Eom</h1>
+      <p class="hero__line">
+        <span class="visually-hidden">I'm building Aura at Rillet.</span>
+        <span aria-hidden="true">I<span class="typed" data-lines='["&#39;m building Aura at Rillet.", " built Agent Observability at Datadog.", " love asking questions.", " go by Barium. The E is silent."]'>'m building Aura at Rillet.</span><span class="caret">|</span></span>
+      </p>
     </div>
-  </nav> 
-  <!-- End section navbar -->
+  </header>
 
+  <main class="pad">
+    <div class="column">
+      <ol class="timeline" aria-label="Work">
+        <li class="timeline__row">
+          <span class="mono">20XX–now</span>
+          <a href="https://www.rillet.com">Rillet</a>
+          <span>AI product manager. Aura, the agent inside the ERP.</span>
+        </li>
+        <li class="timeline__row">
+          <span class="mono">20XX–20XX</span>
+          <span>Datadog</span>
+          <span><a href="https://www.datadoghq.com/blog/datadog-llm-observability/">Agent Observability</a> ($XX,XXX,XXX ARR). <a href="https://www.youtube.com/live/GjcLWupY0jk?t=2877">Observability Pipelines</a>, zero to one, launched in the DASH 2023 keynote. <a href="https://www.datadoghq.com/state-of-ai-engineering/">State of AI Engineering</a>, first edition. <a href="https://vector.dev/">Vector</a>.</span>
+        </li>
+        <li class="timeline__row">
+          <span class="mono">20XX–20XX</span>
+          <span>Before</span>
+          <span>Spotify, Microsoft, Vistaprint.</span>
+        </li>
+      </ol>
 
-  <!-- start section header -->
-  <div id="header" class="home">
-
-    <div class="container">
-      <div class="header-content">
-        <h1>I<span class="typed"></span></h1>
-        <p></p>
-
-        <ul class="list-unstyled list-social">
-          <li><a href="https://www.linkedin.com/in/barium56"><i class="ion-social-linkedin"></i></a></li>
-          <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><i class="ion-social-youtube"></i></a></li>
-        </ul>
-      </div>
+      <footer class="footer">
+        <nav class="footer__links" aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/barium56">LinkedIn</a>
+          <a href="https://barryeom.medium.com">Medium</a>
+          <span>bari.eom@gmail.com</span>
+        </nav>
+        <span class="mono" title="Barium, element 56">Ba 56</span>
+      </footer>
     </div>
-  </div>
-  <!-- End section header -->
-
-
-  <!-- start section about us -->
-  <div id="about" class="paddsection">
-    <div class="container">
-      <div class="row justify-content-between">
-
-
-        <div class="col-lg-7" style="margin-left:auto; margin-right: auto">
-          <div class="about-descr">
-            <h2 class="h2-color"> Element 56 </h2>
-            <p class="p-heading"> I'm Barry Eom. The "E" in my last name, Eom, is silent so my friends call me Barium. </p>
-            <p class="p-heading">
-                And three things really define who I am: <em>sincerity</em>, <em>relentlessness</em>, and <em>optimism. </em></p>
-
-            <!-- <h2 class="h2-color"> The Problem </h2>
-            <p class="p-heading">
-                I love technology and software. But it—the tech industry—has fundamental problems. Many B2C (consumer tech products) today are, among other things, taking advantage of user's data, built to be addictive, and proven to be harmful to our mental health. </p> 
-            <p class="p-heading"> 
-                One of the main issues with the tech industry is that "make the world a better place" mission statements that many companies tout do not align with their business models. At its core, companies are for-profit by their nature and therefore will always prioritize growth and the top- and the bottom-line, as they—the leadership and C-suite at the company—have the fiduciary duty to their shareholders and their financial interests. </p>
-             <p class="p-heading"> 
-                And this has downstream effects. This incentives everyone, even down to the individual engineers, to myopically focus on improving measurable metrics like Monthly Active Users, losing sight of what the company set out to do, just like what <a href="https://www.nytimes.com/2021/10/03/technology/whistle-blower-facebook-frances-haugen.html">Frances Haugen experienced herself</a>. </p>
-
-          <h2 class="h2-color"> My Mission </h2>
-            <p class="p-heading"> This is where I strongly believe sincerity comes in. </p>
-            <p class="p-heading"> My life's mission is to create <em>sincere</em> and <em><i>humane</i></em> technology products, products that enable people and businesses to do more and make all of us genuinely better.  -->
-            
-            <h2 class="h2-color"> My Experiences </h2>
-            <p class="p-heading"> I'm building a LLM Observability solution at Datadog. Learn more about that <a href="https://www.datadoghq.com/blog/datadog-llm-observability/">here</a>. I've had the privilege to bring <a href="https://www.datadoghq.com/blog/observability-pipelines/">Observability Pipelines</a> from zero to one (my <a href="https://www.youtube.com/live/GjcLWupY0jk?si=6ytKY9mZLNobI0tB&t=2877">keynote at the Datadog 2023 DASH Conference</a>.), scale the open source software project, <a href="https://vector.dev/">Vector</a>, as well as drive amazing B2C products at Spotify, Microsoft, and Vistaprint. 
-            </p>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- end section about us -->
-
-  <!-- start section portfolio -->
-  <!-- 
-  <div id="portfolio" class="text-center paddsection">
-
-    <div class="container">
-      <div class="section-title text-center">
-        <h2>Projects</h2>
-      </div>
-
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-
-          <div class="portfolio-list">
-
-            <ul class="nav list-unstyled" id="portfolio-flters">
-              <li class="filter filter-active" data-filter=".all">All</li>
-              <li class="filter" data-filter=".product">Product & Product Proposals</li>
-              <li class="filter" data-filter=".software">Software + Data</li>
-              <li class="filter" data-filter=".humanetech">Humane Technology</li>
-              <li class="filter" data-filter=".communityservice">Community Service</li>
-            </ul>
-
-          </div>
-
-          <div class="portfolio-container">
- -->
-            <!-- IMAGES MUST BE 810 X 450 -->
-
-             <!-- <div class="col-lg-4 col-md-6 portfolio-thumbnail all product">
-              <a class="popup-with-zoom-anim" href="#spotifylive">
-                <img src="assets/images/portfolio/spotify.png" alt="Spotify logo">
-              </a>
-              <div id="spotifylive" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Spotify Live Product Proposal</h1>
-                <p>Spotify's acquisition of Locker Room in early 2021 signaled its attempt to tap into the Live Audio space. Coincidentally enough, two days after I published a Medium article on this topic, Spotify launched Spotify Greenroom, its first live audio platform. The proposal walks through Spotify's strategy and what the experience could look like. The proposal deck in pdf format is available <a href="assets/files/spotifylive.pdf">here</a> and in Medium article format <a href="https://barryeom.medium.com/spotify-live-product-proposal-how-could-live-audio-look-like-on-spotify-3ae75740a071">here</a></p>
-              </div>
-            </div>
-
-            
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software humanetech">
-              <a class="popup-with-zoom-anim" href="#technight">
-                <img src="assets/images/portfolio/technight.jpg" alt="tufts tech and data night pamphlet">
-              </a>
-              <div id="technight" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Tufts Tech and Data Industry Night</h1>
-                <p>In spring of 2019, there was a university wide event called Tufts Tech & Data Industry Night, with its purpose being an opportunity for the audience to reflect on the ethics of the technology industry's future. I directed this event.<br>
-                With a team of five people, I was able to galvanize my team members to raise funds, even partnering with the Tufts Office of the Vice Provost. We used these funds to invite high profile speakers to our school, even flying in James Williams, a renowned author of Stand Out of Our Light and an advisor to the Center for Humane Technology, as our keynote speaker. Subsequently, we were able to resource high level executives from BitSight Technologies and Intralinks, additionally inviting the director of the Internet and Trust Consortium of MIT. Additionally, we were able to set up more than 20 companies to sponsor the event and send representatives for a networking event. <br>
-                In the end, we had a massively successful event—starting with a keynote speaker, a speaker panel, and a networking event—achieving our goal of sparking vital conversations about the ethics of the tech industry and ensuring that the students at Tufts are aware and conscious about the importance of this issue beyond their college career and into their professional lives.</p>
-              </div>
-            </div>
-
-             <div class="col-lg-4 col-md-6 portfolio-thumbnail all product">
-              <a class="popup-with-zoom-anim" href="#msexperts">
-                <img src="assets/images/portfolio/mslogo.jpeg" alt="Microsoft logo">
-              </a>
-              <div id="msexperts" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Microsoft Gig Marketplace</h1>
-                <p>In the summer of 2019, I interned at Microsoft on its gig economy team, where we created a platform that connected small businesses and enterprises to freelance presentation designers. After viewing Microsoft CEO Satya's remarks on <a href="https://news.microsoft.com/march-2021-ignite/">Microsoft Ignite event</a>, I created a proposal for a team at Microsoft, outlining how Microsoft could fit into and empower the future of freelance / gig economy. The proposal is available <a href="assets/files/microsoftgig.pdf">here</a></p>
-              </div>
-            </div>
-
-          
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software">
-              <a class="popup-with-zoom-anim" href="#tkds">
-                <img src="assets/images/portfolio/tkds43.png" alt="tamid keyrus data science group logo">
-              </a>
-              <div id="tkds" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>TAMID Keyrus Data Science Group</h1>
-                <p>I founded this organization on the spring of 2018. By formalizing a partnership with Keyrus, an international data intelligence firm, I created the blueprint of this organization (education, projects, operations, etc) with the help of our advisor, Razvan Nistor, who is a Director of Data Science at Keyrus. So far, we have 25 members, and are working on collaborative projects with our clients Wayfair and Vistaprint. Read more about my story <a href="https://tuftsdaily.com/features/2018/11/19/students-interested-data-science-find-community-campus-new-major-club/">here.</a></p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all product">
-              <a class="popup-with-zoom-anim" href="#datadog-proposal">
-                <img src="assets/images/portfolio/datadog_proposal.png" alt="Datadog proposal cover">
-              </a>
-              <div id="datadog-proposal" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Outside-in Datadog Product Proposal</h1>
-                <p>Before my interview for a Product Manager role at Datadog, I made this outside-in product proposal on my perspective on where Datadog can improve. Looking back, I lacked so much of the context about Datadog's product, but it's still a very solid deck, in my opinion. Check it out <a href="assets/files/datadogproposal.pdf">here</a>.</a></p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software communityservice">
-              <a class="popup-with-zoom-anim" href="#jgcrisiscenter">
-                <img src="assets/images/portfolio/jeannegeiger.png" alt="Jeanne Geiger Crisis Center logo">
-              </a>
-              <div id="jgcrisiscenter" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Jeanne Geiger Crisis Center for Domestic Violence</h1>
-                <p>I'm currently leading a year long software consulting project with my client, Jeanne Geiger, an organization that works to empower survivors of domestic violence and end domestic violenc. I'm working with a designer and ten engineers to launch a website and implement a database that will allow Jeanne Geiger to conslidate and organize all the information they handle on a day-to-day to monthly basis. Read more about <a href="https://jeannegeigercrisiscenter.org">Jeanne Geiger</a>'s mission <a href="http://dvhrt.org/about/"> here</a>. </p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software">
-              <a class="popup-with-zoom-anim" href="#tuftsten">
-                <img src="assets/images/portfolio/ten-new-logo-900.png" alt="textbook exchange network logo">
-              </a>
-              <div id="tuftsten" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Textbook Exchange Network</h1>
-                <p>I created a platform to exchange textbooks for affordable textbooks for students with a team of ten engineers. I led the implementation of a backend database and systems to store 500,000+ books. The textbook exchange has saved more than $500,000 for college students so far, with plans to expand to 4 universities. I used React, Django, PostgreSQL, Node for this project. Although I'm no longer part of the team, you can read more about them here <a href="https://www.textbookexchangenetwork.com/">here.</a></p>
-              </div>
-            </div>
-
-            
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software">
-              <a class="popup-with-zoom-anim" href="#visdash">
-                <img src="assets/images/portfolio/vd.png" alt="visdash logo">
-              </a>
-              <div id="visdash" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>visDash: Vision, Visibility, Visualize</h1>
-                <p>VisDash is an OKR focused organization and visualization dashboard tool for any organization or company. visDash visualized OKRs, such that everyone can visualize how a big picture goal can be broken down into smaller priorities or key results. This system was built to facilitate smooth communication between the executives and other employees; I created this platform after witnessing the abundance of companies and nonprofits that struggle to meet their annual goals and failing to communicate well internally. </a></p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software communityservice">
-              <a class="popup-with-zoom-anim" href="#puam">
-                <img src="assets/images/portfolio/puam.png" alt="punto urban art museum logo">
-              </a>
-              <div id="puam" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Punto Urban Art Museum App</h1>
-                <p>I developed a mobile application with a team of 6 developers at Tufts for Punto Urban Art Museum, an outdoor mural museum based in Salem, MA. I implemented the backend of this application by setting up the Flask and integrating Google Firebase for all data related aspect of the app. The app is available on <a href="https://itunes.apple.com/us/app/punto-urban-art-museum/id1320710363?mt=8">iOS</a></p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all communityservice">
-              <a class="popup-with-zoom-anim" href="#coffeehouse">
-                <img src="assets/images/portfolio/Coffeehouseforacause.jpg" alt="coffeehouse">
-              </a>
-              <div id="coffeehouse" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Coffeehouse for a Cause</h1>
-                <p>I founded this fundraiser my sophomore year of high school. The intention was to cultivate a culture of giving in Belmont, MA, a rather affluent town isolated from homelessness. Initially planned as a minor event, Coffeehouse for a Cause gained a lot of attention from many residents of the town and is now an yearly tradition, having raised more than $15,000 to combat homelessness in the Greater Boston Area. Read more about it <a href="http://belmontonian.com/news/coffeehouse-hits-right-chord-helping-stock-youth-homeless-shelter/">here.</a></p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software">
-              <a class="popup-with-zoom-anim" href="#gameofthrones">
-                <img src="assets/images/portfolio/gameofthrones.png" alt="Game of Thrones Game">
-              </a>
-              <div id="gameofthrones" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Westerosi Storm</h1>
-                <p>As a big Game of Thrones fan, I had to make a game based on the best TV series of all time. Written in Java, main objective is to prevent the White Walkers from taking over Westeros. </p>
-              </div>
-            </div>
-
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all software">
-              <a class="popup-with-zoom-anim" href="#vtc">
-                <img src="assets/images/portfolio/mw_research.png" alt="Mind Wandering Research">
-              </a>
-              <div id="vtc" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>Mind Wandering Research and Processing Script</h1>
-                <p>Cognitive sciences research on standardizing the measurement of mind-wandering, a crudely subjective state of mind. I executed this by writing more than a dozen of data processing scripts in MATLAB and Python to elucidate any correlation between mind wandering and reaction time, an objective form of measuring mind wandering. Method of analysis is VTC (Variance Time Course.</p>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 portfolio-thumbnail all humanetech">
-              <a class="popup-with-zoom-anim" href="#finalpaper">
-                <img src="assets/images/portfolio/humanetech.png" alt="Paper on technology's effect on the brain">
-              </a>
-              <div id="finalpaper" class="portfolio-desc zoom-anim-dialog mfp-hide">
-                <h1>My Final Paper at Tufts on Tech's Effect on the Brain from an Academia Perspective</h1>
-                <p>For my Cognitive and Brain Sciences major, I wrote my final paper on how the effects of constant use of technology can be harmful to our brain and behavior in countless of ways. I also address the complexities and difficulties of conducting academia research on this topic. This paper received an A+ in the Cognitive and Brain Sciences Senior Seminar class. Read it <a href="assets/files/tuftsfinalpaper.pdf">here.</a></p>
-              </div>
-          </div> -->
-
-          <!-- </div>
-        </div>
-      </div>
-    </div>
-  </div> -->
-  </div>
-  <!-- End section portfolio -->
-
-  <!-- start section services -->
-  <!-- <div id="services">
-    <div class="container">
-        <div class="title-padding">
-          <div class="section-title text-center">
-              <h2>Some Generic Skills</h2>
-              <p>Congrats for making this far down! Enjoy the carousel containing very generic blurbs about my skillset 
-          </div>
-        </div>
-        <div class="services-carousel owl-theme">
-
-          <div class="services-block">
-            <i class="ion-ios-browsers-outline"></i>
-            <span>B2B Product</span>
-            <p class="separator">As a product manager at Datadog's Observability Pipelines and open source project Vector.dev, I'm helping startups and enterprises to take complete control of petabytes of observability data.</p>
-          </div>
-
-          <div class="services-block">
-            <i class="ion-ios-color-wand-outline"></i>
-            <span>High impact results</span>
-            <p class="separator">I like getting shit done. I founded a data science organization, have raised $50,000 for variety of charities and events, and directed a major tech event sponsored by Tufts and multibillion dollar enterprises, like Intralinks, Keyrus, and Vistaprint. </p>
-          </div>
-
-          <div class="services-block">
-            <i class="ion-ios-lightbulb-outline"></i>
-            <span>PROGRAMMING</span>
-            <p class="separator">Languages: Python, C, C++, Javascript, Matlab, Java, HTML5/CSS (also Korean, Japanese, and English!) </p>
-          </div>
-
-          <div class="services-block">
-            <i class="ion-ios-lightbulb-outline"></i>
-            <span>Humance Consumer Tech</span>
-            <p class="separator">Previously at Spotify, I enabled artists to get relief from COVID-19 by expanding <a href="https://artists.spotify.com/blog/introducing-artist-fundraising-pick">Artist Fundraising Pick</a> to larger markets and new platforms. At Microsoft, I helped launch Experts, connecting gig workers to small business owners. </p>
-          </div>
-
-          
-
-
-          <div class="services-block">
-
-            <i class="ion-ios-glasses"></i>
-            <span>PSYCHEDELIC ADVOCATION</span>
-            <p class="separator">There's a significant amount of misinformation and misconceptions about pschedelics as a direct result of the war on drugs. Led by Dr. Griffiths at Johns Hopkin's University, there's <a href="https://hopkinspsychedelic.org/index/#research">a lot of research</a> that indicate that psychedelics is beneficial to help and treat mental illness. You'll often find me passionately talking about the benefits and the future of psychedelics anywhere I am.</p>
-          </div> 
-
-
-          <div class="services-block">
-
-            <i class="ion-ios-contact"></i>
-            <span>EMPATHY</span>
-            <p class="separator">Deeply connecting with people is what I live for. I'm fortunate to have had the chance to meet many incredible people, but empathy has helped me connect with them even more. I'm still learning to be more empathetic, but I'm always eager to connect with different people.</p>
-
-          </div>
-          <div class="services-block">
-            <i class="ion-android-color-palette"></i>
-            <span>ART & MUSIC</span>
-            <p class="separator">I'm a musician and an artist. I've played piano for 20 years, and my fav pieces to play are <a href="https://www.youtube.com/watch?v=KpOtuoHL45Y">Liebestraum</a> by Franz Liszt and <a href="https://www.youtube.com/watch?v=-L6jkNPDqTg">Fantaisie Impromptu</a> by Chopin. I've received a Gold Key Award for my writing portfolio (from Scholastics) and have drawn for years.</p>
-          </div>
-
-        </div>
-
-    </div>
-
-  </div> -->
-  <!-- end section services -->
-
-  <!-- ======= Contact Section ======= -->
-  <div id="contact" class="paddsection">
-     <div class="container">
-        <div class="row justify-content-between">
-
-        <div class="container">
-          <div class="section-title text-center">
-            <h2>Contact</h2>
-          </div>
-
-          <div class="col-lg-7" style="margin-left:auto; margin-right: auto">
-            <div class="contact-details">
-              For any inquiries, please reach out to bari.eom[at]gmail.com
-            </div>
-          </div>
-          <!-- <div class="header-content">
-            <div class="center-icon">
-            <ul class="list-unstyled list-social">
-
-              <li><a href="https://www.linkedin.com/in/barium56"><i class="ion-social-linkedin center-icon"></i></a></li>
-              <li><a href="https://www.instagram.com/blakcbarry/"><i class="ion-social-instagram"></i></a></li>
-              <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><i class="ion-social-youtube"></i></a></li>
-            </ul>
-          </div>
-          </div> -->
-        </div>
-      </div> 
-    </div>
-  </div><!-- End Contact Section -->
-
-      
-
-  <!-- <div class="credits"> -->
-
-    <!-- 
-    <p class="credits">&copy; Copyrights Folio. All rights reserved.</p>
-    
-  -->
-  <!-- </div> -->
-
-
-  <!-- JavaScript Libraries -->
-  <script src="lib/jquery/jquery.min.js"></script>
-  <script src="lib/jquery/jquery-migrate.min.js"></script>
-  <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="lib/typed/typed.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/magnific-popup/magnific-popup.min.js"></script>
-  <script src="lib/isotope/isotope.pkgd.min.js"></script>
-
-  <!-- Contact Form JavaScript File -->
-  <script src="contactform/contactform.js"></script>
-
-  <!-- Template Main Javascript File -->
-  <script src="js/main.js"></script>
-
+  </main>
 </body>
-
 </html>

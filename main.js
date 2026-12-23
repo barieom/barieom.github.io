@@ -1,0 +1,48 @@
+// Typed headline and optional analytics. No dependencies.
+
+(() => {
+  const el = document.querySelector('.typed');
+  if (!el) return;
+
+  let lines;
+  try { lines = JSON.parse(el.dataset.lines); } catch { return; }
+  if (!Array.isArray(lines) || lines.length < 2) return;
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const TICK = 55;
+  const HOLD = 40; // ticks to hold a full line
+  let timer = null;
+  let li = 0, n = lines[0].length, deleting = false, pause = HOLD;
+
+  const step = () => {
+    if (pause > 0) { pause -= 1; return; }
+    const line = lines[li];
+    if (!deleting && n < line.length) n += 1;
+    else if (!deleting) { deleting = true; pause = HOLD; }
+    else if (n > 0) n -= 1;
+    else { deleting = false; li = (li + 1) % lines.length; pause = 4; }
+    el.textContent = lines[li].slice(0, n);
+  };
+
+  const start = () => { if (!timer && !document.hidden) timer = setInterval(step, TICK); };
+  const stop = () => { clearInterval(timer); timer = null; };
+  const reset = () => { stop(); li = 0; n = lines[0].length; deleting = false; pause = HOLD; el.textContent = lines[0]; };
+
+  reduce.addEventListener('change', () => (reduce.matches ? reset() : start()));
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : !reduce.matches && start()));
+  if (!reduce.matches) start();
+})();
+
+// Google Analytics 4. Set the measurement ID to turn it on.
+(() => {
+  const GA_ID = ''; // e.g. 'G-XXXXXXXXXX'
+  if (!GA_ID) return;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID);
+})();
