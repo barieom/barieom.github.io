@@ -1,6 +1,6 @@
 /* Stage black: colours taken from the DASH 2023 keynote photo. Dark only by design.
-   Instrument Serif for the hero (name and headline); its companion, Instrument Sans,
-   for everything else. */
+   Instrument Serif for the hero (name and headline); Newsreader, a text serif drawn
+   for reading at small sizes, for everything else. */
 :root {
   --bg: #0a0c10;
   --fg: #e8eaee;
@@ -10,7 +10,7 @@
   --name: #d6d9dd;
 
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --text: "Newsreader", Georgia, "Times New Roman", serif;
 
   color-scheme: dark;
 }
@@ -23,8 +23,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: var(--sans);
-  font-size: 16px;
+  font-family: var(--text);
+  font-size: 18px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
@@ -38,7 +38,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-ra
   padding-right: max(16px, 8vw, env(safe-area-inset-right, 0px));
 }
 
-.meta { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta { font-size: 15px; font-style: italic; color: var(--muted); font-variant-numeric: tabular-nums; }
 .org { font-weight: 500; color: var(--fg); }
 a.org:hover { color: var(--link); text-decoration: none; }
 
@@ -104,7 +104,7 @@ main { padding-top: 64px; padding-bottom: 72px; }
 
 .footer {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
-  font-size: 15px; color: var(--muted);
+  font-size: 16px; color: var(--muted);
 }
 .footer__links { display: flex; flex-wrap: wrap; gap: 20px; align-items: baseline; }
 
