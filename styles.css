@@ -122,3 +122,13 @@ main { padding-top: 64px; padding-bottom: 72px; }
 @media (prefers-reduced-motion: reduce) {
   .caret { animation: none; }
 }
+
+/* Span bars: each row's time on one 2019-to-now axis, like spans in a trace.
+   Positions are percent of Jan 2019 to Dec 2026. */
+.when { display: flex; flex-direction: column; gap: 8px; }
+.span-track { position: relative; display: block; height: 3px; background: var(--line); border-radius: 2px; }
+.span-track i { position: absolute; top: 0; height: 100%; border-radius: 2px;
+  left: calc(var(--s) * 1%); width: calc(var(--w) * 1%); background: #56647c; }
+.span-track i.alt { background: #7d93b8; }
+.span-track i.now { background: var(--link); box-shadow: 0 0 8px rgb(134 180 255 / 0.5); }
+@media (max-width: 600px) { .span-track { max-width: 160px; } }
