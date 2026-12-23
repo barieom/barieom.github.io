@@ -22,7 +22,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="preload" as="image" href="/img/keynote-1600.jpg" imagesrcset="/img/keynote-960.jpg 960w, /img/keynote-1600.jpg 1600w, /img/keynote-2400.jpg 2400w" imagesizes="100vw">
   <link rel="stylesheet" href="/styles.css">
   <script src="/main.js" defer></script>
@@ -47,50 +47,195 @@
 
   <main class="pad">
     <div class="column">
-      <ol class="timeline" aria-label="Work">
-        <li class="timeline__row">
-          <span class="meta">2026–now</span>
-          <a class="org" href="https://www.rillet.com">Rillet</a>
-          <ul class="items">
-            <li>Leading all things AI, including Aura, the agent inside the ERP</li>
-          </ul>
-        </li>
-        <li class="timeline__row">
-          <span class="meta">2021–2026</span>
-          <span class="org">Datadog</span>
-          <ul class="items">
-            <li><a href="https://www.datadoghq.com/products/ai/agent-observability/">Agent Observability</a>, zero to one and scaled to $XXM ARR and X000+ customers, <a href="https://www.datadoghq.com/blog/datadog-llm-observability/">launched as LLM Observability</a></li>
-            <li>Led the first <a href="https://www.datadoghq.com/state-of-ai-engineering/">State of AI Engineering</a> report end to end</li>
-            <li><a href="https://www.youtube.com/live/GjcLWupY0jk?t=2877">Observability Pipelines</a>, zero to one and scaled to $XM ARR, launched in the DASH 2023 keynote</li>
-            <li>Scaled <a href="https://github.com/vectordotdev/vector">Vector</a> from 2M to 5M monthly installs</li>
-          </ul>
-        </li>
-        <li class="timeline__row">
-          <span class="meta">2020–2021</span>
-          <span class="org">EY-Parthenon</span>
-          <ul class="items">
-            <li>Software strategy group</li>
-            <li>Software due diligence on $XXM to $XXB deals for PE and growth investors</li>
-          </ul>
-        </li>
-        <li class="timeline__row">
-          <span class="meta"></span>
-          <span class="org">Internships</span>
-          <ul class="items">
-            <li>Spotify, where Artist Fundraising Pick reached 60M users</li>
-            <li>Microsoft, Vistaprint</li>
-          </ul>
-        </li>
-        <li class="timeline__row">
-          <span class="meta"></span>
-          <span class="org">Tufts</span>
-          <ul class="items">
-            <li>BS Computer Science and Cognitive and Brain Sciences</li>
-            <li>Summa cum laude</li>
-            <li>Tufts Senior Award</li>
-          </ul>
-        </li>
-      </ol>
+      <section class="trace" aria-labelledby="work-title">
+        <h2 id="work-title" class="visually-hidden">Work, as a trace</h2>
+        <div class="trace__frame">
+          <div class="trace__tree">
+            <p class="trace__head"><span>trace <b>barry.eom</b></span><span>10 spans · 2 events · <span class="ok">0 errors</span> · 7y 8m · <span class="live" aria-hidden="true"></span> running</span></p>
+            <ul class="trace__rows">
+              <li><button class="span-row" type="button" data-span="root" aria-controls="span-root" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true"></span><span class="kind kind--person" title="Person"><span class="visually-hidden">Person: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><span class="span-row__op">barry.eom</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:0;--w:100;--c:var(--c-root)"></i></span>
+                <span class="span-row__dur">7y 8m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="rillet" aria-controls="span-rillet" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">├ </span><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span><span class="span-row__op">rillet</span><span class="live" title="Running"><span class="visually-hidden">(current)</span></span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:90.22;--w:9.78;--c:var(--c-rillet)"></i></span>
+                <span class="span-row__dur">9m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="datadog" aria-controls="span-datadog" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">├ </span><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span><span class="span-row__op">datadog</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:32.61;--w:57.61;--c:var(--c-datadog)"></i></span>
+                <span class="span-row__dur">4y 5m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="agent" aria-controls="span-agent" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">│ ├ </span><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="span-row__op">agent-observability</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:63.04;--w:27.18;--c:var(--c-datadog)"></i></span>
+                <span class="span-row__dur">2y 1m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="soae" aria-controls="span-soae" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">│ │ └ </span><span class="kind kind--event" title="Event"><span class="visually-hidden">Event: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 9-9 9-9-9z"/></svg></span><span class="span-row__op">state-of-ai-engineering.report</span></span>
+                <span class="lat" aria-hidden="true"></span>
+                <span class="span-row__dur">event</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="op" aria-controls="span-op" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">│ └ </span><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="span-row__op">observability-pipelines</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:32.61;--w:30.43;--c:var(--c-datadog)"></i></span>
+                <span class="span-row__dur">2y 4m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="dash" aria-controls="span-dash" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">│   ├ </span><span class="kind kind--event" title="Event"><span class="visually-hidden">Event: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 9-9 9-9-9z"/></svg></span><span class="span-row__op">dash-2023.keynote</span></span>
+                <span class="lat" aria-hidden="true"><b class="lat__pt" style="--s:55.43"></b></span>
+                <span class="span-row__dur">Aug 2023</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="vector" aria-controls="span-vector" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">│   └ </span><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="span-row__op">vector</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:32.61;--w:20.65;--c:var(--c-datadog)"></i></span>
+                <span class="span-row__dur">1y 7m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="ey" aria-controls="span-ey" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">├ </span><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span><span class="span-row__op">ey-parthenon</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:19.57;--w:10.86;--c:var(--c-ey)"></i></span>
+                <span class="span-row__dur">10m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="spotify" aria-controls="span-spotify" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">├ </span><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span><span class="span-row__op">spotify</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:14.13;--w:4.35;--c:var(--c-intern)"></i></span>
+                <span class="span-row__dur">4m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="microsoft" aria-controls="span-microsoft" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">├ </span><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span><span class="span-row__op">microsoft</span></span>
+                <span class="lat" aria-hidden="true"><i style="--s:0;--w:4.35;--c:var(--c-intern)"></i></span>
+                <span class="span-row__dur">4m</span>
+              </button></li>
+              <li><button class="span-row" type="button" data-span="tufts" aria-controls="span-tufts" aria-pressed="false">
+                <span class="span-row__name"><span class="guide" aria-hidden="true">└ </span><span class="kind kind--school" title="School"><span class="visually-hidden">School: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg></span><span class="span-row__op">tufts</span></span>
+                <span class="lat lat--clip" aria-hidden="true"><i style="--s:0;--w:14.13;--c:var(--c-root)"></i></span>
+                <span class="span-row__dur">May 2020</span>
+              </button></li>
+            </ul>
+          </div>
+          <div class="trace__details" aria-live="polite">
+            <section class="span-det" id="span-root" data-span="root" aria-label="barry.eom">
+              <h3 class="span-det__title"><span class="kind kind--person" title="Person"><span class="visually-hidden">Person: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>barry.eom<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">May 2019 → Dec 2026 · 7y 8m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Product leader for AI and observability</dd>
+                <dt>focus</dt><dd>Agents, evals, observability</dd>
+                <dt>languages</dt><dd>English, Korean, Japanese</dd>
+                
+              </dl>
+            </section>
+            <section class="span-det" id="span-rillet" data-span="rillet" aria-label="rillet">
+              <h3 class="span-det__title"><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>rillet<span class="live" aria-hidden="true"></span></h3>
+              <p class="span-det__when">Apr 2026 → now · 9m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Leading all things AI</dd>
+                <dt>role</dt><dd>AI product</dd>
+                <dt>scope</dt><dd>Every AI product, from the agent to how its quality is measured</dd>
+                <dt>product</dt><dd>Aura, the agent harness for finance work</dd>
+                <dt>links</dt><dd class="vals__links"><a href="https://www.rillet.com">rillet.com<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-datadog" data-span="datadog" aria-label="datadog">
+              <h3 class="span-det__title"><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>datadog<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Nov 2021 → Mar 2026 · 4y 5m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Took two products from zero to one and scaled both</dd>
+                <dt>role</dt><dd>Product manager</dd>
+                
+              </dl>
+            </section>
+            <section class="span-det" id="span-agent" data-span="agent" aria-label="agent-observability">
+              <h3 class="span-det__title"><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>agent-observability<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Mar 2024 → Mar 2026 · 2y 1m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Zero to one, then scaled into a leader in monitoring AI agents</dd>
+                <dt>arr</dt><dd>$XXM</dd>
+                <dt>customers</dt><dd>X000+</dd>
+                <dt>enterprises</dt><dd>400</dd>
+                <dt>partners</dt><dd>AWS Bedrock, Anthropic, NVIDIA, Google Gemini, Azure, Mistral, CrewAI</dd>
+                <dt>launched_as</dt><dd>LLM Observability</dd>
+                <dt>links</dt><dd class="vals__links"><a href="https://www.datadoghq.com/products/ai/agent-observability/">Product<span aria-hidden="true"> ↗</span></a><a href="https://www.datadoghq.com/blog/datadog-llm-observability/">Launch post<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-soae" data-span="soae" aria-label="state-of-ai-engineering.report">
+              <h3 class="span-det__title"><span class="kind kind--event" title="Event"><span class="visually-hidden">Event: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 9-9 9-9-9z"/></svg></span>state-of-ai-engineering.report</h3>
+              
+              <dl class="vals">
+                <dt>summary</dt><dd>Led the first State of AI Engineering report end to end</dd>
+                
+                <dt>links</dt><dd class="vals__links"><a href="https://www.datadoghq.com/state-of-ai-engineering/">Read the report<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-op" data-span="op" aria-label="observability-pipelines">
+              <h3 class="span-det__title"><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>observability-pipelines<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Nov 2021 → Feb 2024 · 2y 4m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Zero to one, then scaled for enterprises running observability at scale</dd>
+                <dt>arr</dt><dd>$XM</dd>
+                <dt>links</dt><dd class="vals__links"><a href="https://www.youtube.com/live/GjcLWupY0jk?t=2877">Keynote<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-dash" data-span="dash" aria-label="dash-2023.keynote">
+              <h3 class="span-det__title"><span class="kind kind--event" title="Event"><span class="visually-hidden">Event: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 9-9 9-9-9z"/></svg></span>dash-2023.keynote</h3>
+              <p class="span-det__when">Aug 2023</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Launched a major release on the DASH 2023 keynote stage</dd>
+                <dt>date</dt><dd>August 2023</dd>
+                <dt>links</dt><dd class="vals__links"><a href="https://www.youtube.com/live/GjcLWupY0jk?t=2877">Watch<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-vector" data-span="vector" aria-label="vector">
+              <h3 class="span-det__title"><span class="kind kind--product" title="Product"><span class="visually-hidden">Product: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>vector<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Nov 2021 → May 2023 · 1y 7m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Scaled the open source data pipeline under Observability Pipelines</dd>
+                <dt>monthly_installs</dt><dd>2M to 5M</dd>
+                <dt>links</dt><dd class="vals__links"><a href="https://github.com/vectordotdev/vector">GitHub<span aria-hidden="true"> ↗</span></a></dd>
+              </dl>
+            </section>
+            <section class="span-det" id="span-ey" data-span="ey" aria-label="ey-parthenon">
+              <h3 class="span-det__title"><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>ey-parthenon<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Nov 2020 → Aug 2021 · 10m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Software strategy for private equity and growth investors</dd>
+                <dt>deals</dt><dd>$XXM to $XXB</dd>
+                
+              </dl>
+            </section>
+            <section class="span-det" id="span-spotify" data-span="spotify" aria-label="spotify">
+              <h3 class="span-det__title"><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>spotify<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Jun 2020 → Sep 2020 · 4m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Brought Artist Fundraising Pick to new markets and platforms</dd>
+                <dt>reach</dt><dd>60M users</dd>
+                <dt>role</dt><dd>Product manager intern</dd>
+                
+              </dl>
+            </section>
+            <section class="span-det" id="span-microsoft" data-span="microsoft" aria-label="microsoft">
+              <h3 class="span-det__title"><span class="kind kind--company" title="Company"><span class="visually-hidden">Company: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 21V7l8-4 8 4v14"/><path d="M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>microsoft<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">May 2019 → Aug 2019 · 4m</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>Program manager internship</dd>
+                
+                
+              </dl>
+            </section>
+            <section class="span-det" id="span-tufts" data-span="tufts" aria-label="tufts">
+              <h3 class="span-det__title"><span class="kind kind--school" title="School"><span class="visually-hidden">School: </span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg></span>tufts<span class="ok" aria-hidden="true">✓</span></h3>
+              <p class="span-det__when">Graduated May 2020</p>
+              <dl class="vals">
+                <dt>summary</dt><dd>BS, Computer Science and Cognitive and Brain Sciences</dd>
+                <dt>honors</dt><dd><ul class="chips"><li>Summa cum laude</li><li title="For academic excellence, distinguished leadership and outstanding contributions">Tufts Senior Award 2020</li></ul></dd>
+                <dt>activities</dt><dd><ul class="chips"><li title="Founded and led the group">Founder, TAMID-Keyrus Data Science Group</li><li title="Fundraised and organized a symposium on humane tech, 2019">Organizer, Tech &amp; Data Industry Night</li><li>Project lead, JumboCode</li><li title="Tufts Integrative Cognitive Neuroscience Lab">Researcher, Integrative Cognitive Neuroscience Lab</li><li>Exec board, Leonard Carmichael Society</li><li>Lead, TAMID Group</li><li title="Teaching assistant, COMP 11: Intro to Computer Science">TA, COMP 11</li><li>Club soccer</li></ul></dd>
+                
+              </dl>
+            </section>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <nav class="footer__links" aria-label="Elsewhere">
